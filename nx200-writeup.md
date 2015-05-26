@@ -2,26 +2,23 @@
 
 root@KaliBox:~# ./exploit.pl | nc -p 4222 0.0.0.0 9999
 
-Welcome warrior.  What is your name?
-You wake up in a cave.  You have no recollection of how you got here.You have 3 options:
-1. Wait here for something to happen.
-2. Go deeper into the cave.
-3. Exit the cave.
-Please make a choice 1 - 3: 
+Welcome warrior.  What is your name?  
+You wake up in a cave.  You have no recollection of how you got here.You have 3 options:  
+1. Wait here for something to happen.  
+2. Go deeper into the cave.  
+3. Exit the cave.  
+Please make a choice 1 - 3:   
 
-_**-- SNIP --**_
+_**-- SNIP --**_  
 
 Your instincts tell you something is amiss, and they've never lead you astray before.
 You plunge your sword into the man's chest.  His face contorts as his body crumples.
 In amazement, you watch as the man's form changes to that of a large and hideous grue!
 In your childhood you'd heard tale of the King of the Grue.  A vicious and fearsome beast,
  capable of changing his appearance at will.
-You 
-
-_**cat key**_
-
-_**It's nice and dark in here. Just the way the grues like it...**_
-
+You   
+_**cat key**_  
+_**It's nice and dark in here. Just the way the grues like it...**_  
 
 ***
 
